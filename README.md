@@ -2,7 +2,7 @@
 
 <br>
 <br>
-![Concrete Strength Predictor](screenshotOfTool.JPG)
+![Concrete Strength Predictor](./screenshotOfTool.JPG)
 <br>
 <br>
 
